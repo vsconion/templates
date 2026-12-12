@@ -15,6 +15,7 @@ export default defineConfig({
 		react(),
 		emdash({
 			database: d1({ binding: "DB", session: "auto", coalesce: true }),
+			migrations: { runtime: "auto" },
 			storage: r2({ binding: "MEDIA" }),
 		}),
 	],
